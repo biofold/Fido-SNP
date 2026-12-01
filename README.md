@@ -71,7 +71,7 @@ HOW TO RUN
         plain tab separated file with 4 columns: chr, position, ref, alt
         python fido_variants.py test/test_canfam3.tsv -g canfam3
        
-        vcf file with in the firt 5 columns: chr, position, rsid, ref, alt  
+        vcf file with in the first 5 columns: chr, position, rsid, ref, alt  
         python fido_variants.py test/test_canfam3.tsv.gz --vcf -g canfam3
 
 
@@ -84,3 +84,5 @@ OUTPUT
         1       15189413        C       G       Yes     Pathogenic    0.515   0.075  -0.027   0.317
         5       34700967        T       A       Yes     Benign        0.145   0.242   0.766   0.678
         9       54071528        T       C       Yes     Benign        0.327   0.246  -0.402   0.260
+
+Last update: 2026-12-01
